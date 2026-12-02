@@ -1,0 +1,25 @@
+
+.title{
+    text-align: center;
+    padding-block: 20px;
+}
+
+.title h2{
+    font-weight: 900;
+    font-size: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+.title h2::after{
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    right: 0;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgb(58, 55, 55);
+}

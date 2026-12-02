@@ -1,0 +1,21 @@
+
+.offer{
+    background: linear-gradient(360deg,#219c67,#83e09f22 60%);
+    width: 70%;
+    margin: auto;
+    margin-block: 100px;
+    text-align: center;
+}
+
+.leftCol{
+    text-align: start;
+    padding: 40px 60px ;
+}
+
+.leftCol h1{
+    font-weight: 900;
+}
+
+.leftCol p{
+    font-weight: 900;
+}

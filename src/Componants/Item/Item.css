@@ -1,0 +1,18 @@
+
+.item{
+    border: 1px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.item:hover{
+    transform: scale(1.1);
+}
+
+
+.sspan{
+    text-decoration: line-through;
+    color: #777;
+    font-weight: 800;
+}
