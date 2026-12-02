@@ -10,6 +10,10 @@ import ShopCategory from './Pages/ShopCategory';
 import Product from './Pages/Product';
 import Login from './Pages/Login';
 
+import bannerMen from './assets/banner.jpg';
+import bannerWommen from './assets/women_banner.avif';
+import bannerKids from './assets/kids_banner.jpg';
+
 
 function App() {
   return <div>
@@ -20,9 +24,9 @@ function App() {
       <Routes>
         <Route path='/' element={<Shop/>}/>
         <Route path='/cart' element={<Cart/>}/>
-        <Route path='/men' element={<ShopCategory category={'men'}/>}/>  
-        <Route path='/wommen' element={<ShopCategory category={'wommen'}/>}/>  
-        <Route path='/kids' element={<ShopCategory category={'kids'}/>}/>  
+        <Route path='/men' element={<ShopCategory banner={bannerMen} category={'men'}/>}/>  
+        <Route path='/wommen' element={<ShopCategory banner={bannerWommen} category={'women'}/>}/>  
+        <Route path='/kids' element={<ShopCategory banner={bannerKids} category={'kid'}/>}/>  
         <Route path='/product' element={<Product/>}/>
         <Route path='/login' element={<Login/>}/>
         <Route path=':productId' element={<Product/>}/>
